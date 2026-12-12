@@ -1,6 +1,6 @@
 # Memo Quyết Định · StudyBuddy AI (Nhóm Pinky)
 
-- **Người nhận:** Giảng viên hướng dẫn (3 GV phụ trách 2 lớp học phần lý thuyết K2022) và Trưởng khoa CNTT.
+- **Người nhận:** Giảng viên hướng dẫn (3 giảng viên phụ trách 2 lớp học phần lý thuyết K2022) và Trưởng khoa CNTT.
 - **Phạm vi:** Công cụ **StudyBuddy AI** · Nhóm người dùng **50 sinh viên pilot K2022** · 3 workflow (`W1` Tra cứu có trích dẫn, `W2` Phản hồi bài tự luyện theo rubric, `W3` Báo lỗi & chuyển cấp ngoại lệ).
 - **Tài liệu đối chiếu:** [`report/dashboard-v2.md`](dashboard-v2.md).
 
