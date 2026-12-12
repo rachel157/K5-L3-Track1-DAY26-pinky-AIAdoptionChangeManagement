@@ -22,7 +22,7 @@
 
 ### ChuMaiHong-2A202603377
 
-- **Công việc đã làm:** Điều phối nhóm theo 3 chặng 120 phút; thực hiện quét 5 vùng và áp dụng Readiness Check để đánh giá điều kiện mở pilot; xây dựng Khối B gồm 5 chỉ số 2 cấp (`M1`–`M5`) có đủ công thức, mẫu số, baseline/kế hoạch đo, ngưỡng và hành động khi xấu; thiết lập lộ trình 30–60–90 ngày và soạn thảo bản cuối [`report/decision-memo.md`](report/decision-memo.md) thống nhất quyết định **Sửa (đề xuất có điều kiện)**.
+- **Công việc đã làm:** Điều phối nhóm theo 3 chặng 120 phút; thực hiện quét 5 vùng và áp dụng Readiness Check để đánh giá điều kiện mở pilot; xây dựng Khối B gồm 5 chỉ số 2 cấp (`M1`–`M5`) có công thức, mẫu số, baseline/kế hoạch đo, ngưỡng và hành động khi xấu; thiết lập lộ trình 30–60–90 ngày và soạn thảo bản cuối [`report/decision-memo.md`](report/decision-memo.md) thống nhất quyết định **Sửa (đề xuất có điều kiện)**. Vai trò là điều phối/measurement owner, triệu tập Gate và kích hoạt runbook theo phân quyền; không tự phê duyệt rubric, kiến thức, PII/SSO hoặc mở rộng cấp Khoa.
 - **Minh chứng:** Khối B, Lộ trình 30–60–90 ngày, Luật quyết định trong [`report/dashboard-v2.md`](report/dashboard-v2.md) và toàn văn [`report/decision-memo.md`](report/decision-memo.md).
 - **Điều đã học:** Cách xây dựng luật quyết định ưu tiên chất lượng và rủi ro cao hơn lượt sử dụng hay tốc độ, đồng thời hiểu rõ ranh giới giữa kết luận dựa trên dữ liệu đã đo với đề xuất có điều kiện khi chưa có dữ liệu pilot thực tế.
 
