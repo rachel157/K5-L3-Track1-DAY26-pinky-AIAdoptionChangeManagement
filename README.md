@@ -1,5 +1,13 @@
 # K5 · L3 · Track 1 · Day26 · AI Adoption & Change Management
 
+## Sản phẩm bài nộp · Nhóm Pinky
+
+- **Thông tin nhóm & đóng góp cá nhân:** [`TEAM.md`](TEAM.md)
+- **Dashboard Hành Động v2 (StudyBuddy AI):** [`report/dashboard-v2.md`](report/dashboard-v2.md)
+- **Memo quyết định (Tiếp tục / Sửa / Dừng):** [`report/decision-memo.md`](report/decision-memo.md)
+
+---
+
 **Bài nhóm · 120 phút · mỗi nhóm nộp đúng một repo chung.** Nhóm trưởng fork repo đề bài và nộp link fork của nhóm. Thành viên không tạo repo nộp riêng. Tệp [TEAM.md](TEAM.md) ở thư mục gốc là bắt buộc và phải có đầy đủ danh sách thành viên.
 
 ## Bài tập
